@@ -21,7 +21,7 @@
 ## 2. Estado Actual — Etapa 1 (Completada)
 
 ### Qué funciona hoy
-- **Portada oficial (`src/components/OfficialCover.tsx`):** Fondo urbano con textura de bandera chilena en transparencia media (`/src/assets/images/chile_urban_flag_backdrop_1796793777395.jpg`), título y subtítulo oficiales, botón verde `DENTRE PO, GANCHO` que lleva y enfoca el buscador, y firma diagonal `by Batpichon`.
+- **Portada oficial (`src/components/OfficialCover.tsx`):** Usa la pieza gráfica oficial aprobada por Batpichon (`/assets/aistudio/file_000000003644820ebcd39e6e7372ea69_dfc99801.png`) sin redibujar ni recortar, adaptada sin deformación a móvil y escritorio con el botón interactivo `DENTRE PO, GANCHO` superpuesto exactamente sobre el arte original.
 - **Buscador y filtros (`src/components/DictionaryExplorer.tsx`):** Búsqueda instantánea (insensible a tildes) sobre término, variantes, definiciones, ejemplos, sinónimos y notas regionales; filtros por categoría (`Palabra`, `Modismo`, `Frase`) y región (`Transversal`, `Norte`, `Centro`, `Sur`); botón `Tirar una al azar`.
 - **Fichas de palabras (`src/components/WordDetailModal.tsx`):** Modal/hoja móvil con definiciones numeradas, ejemplos cotidianos, nota regional, variantes y sinónimos clicables que navegan a la expresión relacionada.
 - **Sección humorística (`src/components/HumorSection.tsx`):** Sección `¿Y esta cuestión qué es?` con la frase literal de Batpichon.
