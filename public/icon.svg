@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="EN CHILENO Y QUÉ WA?">
+  <rect width="512" height="512" rx="96" fill="#111318" />
+  <rect x="44" y="44" width="424" height="424" rx="64" fill="#F4F1EA" />
+  <rect x="44" y="44" width="184" height="212" rx="24" fill="#0039A6" />
+  <rect x="44" y="256" width="424" height="172" fill="#D52B1E" />
+  <rect x="44" y="424" width="424" height="44" rx="12" fill="#15803D" />
+  <polygon
+    points="136,90 150,132 194,132 158,158 172,200 136,174 100,200 114,158 78,132 122,132"
+    fill="#F8FAFC"
+  />
+  <text
+    x="346"
+    y="195"
+    text-anchor="middle"
+    font-family="sans-serif"
+    font-weight="900"
+    font-size="112"
+    fill="#111318"
+  >WA?</text>
+</svg>

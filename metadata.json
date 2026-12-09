@@ -1,0 +1,6 @@
+{
+  "name": "EN CHILENO Y QUÉ WA?",
+  "description": "Diccionario de palabras, modismos y frases chilenas. by Batpichon",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
